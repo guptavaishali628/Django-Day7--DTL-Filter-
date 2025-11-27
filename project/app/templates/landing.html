@@ -1,0 +1,44 @@
+<!---------------"|" indicate filter-->
+<!-- {{name|upper}}
+<br/>
+{{name|lower}}
+<br/>
+{{name|title}}
+<br/>
+{{name|capfirst}}
+<br/>
+<pre>{{name|center:"15"}}</pre>
+<br/>
+<pre>{{name|ljust:"10"}}</pre>
+<br/>
+<pre>{{name|rjust:"10"}}</pre>
+<br/>
+{{name|cut:"i"}}
+<br/>
+{{name|random}}
+<br/>
+{{name|slice:"-2"}} -->
+
+<!--------------------for loop----------------------->
+{% for i in data %}
+       <!----------name------->
+        <!-- {{i}}
+        <br/> -->
+        <!----------serial number------->
+        <!-- {{forloop.counter}}
+        <br/> -->
+        <!----------name with serial number------->
+        {{forloop.counter}} {{i}}<br/>
+
+{% endfor %}  
+<!-------------------deafult value access------------->
+Welcome {{name|default:'Guest'}}
+
+<!-------------------fliping registration page with logout button-------->
+<!---------------if else condition----------------------->
+{% if data %}
+    <button>Logout</button>
+{% else %}
+    <button>Registration</button>
+    <button>Login</button>
+{% endif %}  
